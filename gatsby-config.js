@@ -4,10 +4,10 @@ module.exports = {
   siteMetadata: {
     title: 'Jeevanandham D',
     description:
-      'Jeevanandham D is a software engineer who specializes in building (and occasionally designing) exceptional digital experiences.',
-    siteUrl: 'https://jeevanandhamD.com', // No trailing slash allowed!
+      'Jeevanandham D is a full-stack software engineer in Chennai building scalable web, mobile and backend systems, currently an AI Software Development Engineer at Pando.ai.',
+    siteUrl: 'https://jeevananadhamportfolio.netlify.app', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
-    twitterUsername: '@bchiang7',
+    twitterUsername: '',
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -42,13 +42,6 @@ module.exports = {
       options: {
         name: 'content',
         path: `${__dirname}/content/`,
-      },
-    },
-    {
-      resolve: `gatsby-source-filesystem`,
-      options: {
-        name: `posts`,
-        path: `${__dirname}/content/posts`,
       },
     },
     {
@@ -147,12 +140,6 @@ module.exports = {
             },
           },
         ],
-      },
-    },
-    {
-      resolve: `gatsby-plugin-google-analytics`,
-      options: {
-        trackingId: 'UA-45666519-2',
       },
     },
   ],

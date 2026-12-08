@@ -128,17 +128,16 @@ const About = () => {
   const skills = [
     'JavaScript (ES6+)',
     'TypeScript',
-    'React',
+    'Go',
+    'React & Next.js',
+    'Vue.js',
     'React Native',
-    'Golang',
-    'Node.js',
+    'Node.js & Express',
+    'PostgreSQL',
     'MongoDB',
-    'Html',
-    'Html5',
-    'CSS',
-    'SCSS',
-    'Webpack',
-    'Docker',
+    'Redis',
+    'AWS & Docker',
+    'Jenkins CI/CD',
   ];
 
   return (
@@ -149,27 +148,26 @@ const About = () => {
         <StyledText>
           <div>
             <p>
-              Hello! My name is Jeevanandham and I enjoy creating things that live on the internet.
-              My interest in web development started back in 2018 when I decided to try editing
-              custom Web Pages — turns out hacking together a custom reblog button taught me a lot
-              about HTML &amp; CSS!
+              Hello! I’m Jeevanandham, or Jeeva for short. I enjoy turning messy, real-world
+              problems into software that is fast and dependable. My journey started in 2018 when I
+              began my B.Tech in Information Technology at the College of Engineering, Guindy (Anna
+              University).
             </p>
 
             <p>
               Fast-forward to today, and I’ve had the privilege of working at{' '}
-              <a href="https://www.shiash.com/">a start-up</a>,{' '}
-              <a href="https://www.tekion.com/">a sass automotive industry</a>, My main focus these
-              days is building accessible, inclusive products and digital experiences at{' '}
-              <a href="https://www.tekion.com/">Tekion</a> for a variety of clients.
+              <a href="https://www.shiashInfo.com/">a start-up</a>,{' '}
+              <a href="https://www.tekion.com/">an automotive retail SaaS company</a>, and now{' '}
+              <a href="https://pando.ai/">Pando.ai</a>. There I architected Rate Intelligence (RIQ)
+              end to end, cutting API latency from 3 seconds to 300–400 ms and raising carrier API
+              success to 99%. I enjoy system design (HLD/LLD), microservices and real-time systems,
+              from shipment tracking to live messaging.
             </p>
 
             <p>
-              I also recently{' '}
-              <a href="https://www.newline.co/courses/build-a-spotify-connected-app">
-                launched a course
-              </a>{' '}
-              that covers everything you need to build a web app with the Yelp Camp using Node &amp;
-              React.
+              Along the way I received the Trailblazer Award at Pando.ai and won First Prize at
+              Chennai Teknovation. Outside work, I’m building Reex, a fully local, voice-driven
+              multi-agent AI assistant.
             </p>
 
             <p>Here are a few technologies I’ve been working with recently:</p>

@@ -1,15 +1,14 @@
 ---
-date: '2'
+date: '5'
 title: 'Farm Management'
 cover: './FarmManagement.png'
 github: 'https://github.com/JeevanandhamD23/Farmstand'
-# external: 'https://spotify-profile.herokuapp.com/'
 tech:
-  - JS
+  - JavaScript
   - EJS
   - Express
-  - Mongo
+  - MongoDB
   - Heroku
 ---
 
-A Webpage for Farmers to keep track of their local market stocks such as where a user can create products and list of shops in their localities along with the listed products.It also contains retail shop methodologies
+A web app for farmers to keep track of stock at their local markets. Users can create products and list the shops near them that carry each one, with simple retail workflows built in.

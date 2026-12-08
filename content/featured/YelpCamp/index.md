@@ -1,14 +1,13 @@
 ---
-date: '1'
+date: '4'
 title: 'Yelp Camp'
 cover: './yelpCamp.png'
 github: 'https://github.com/JeevanandhamD23/Yelp-Camp'
-# external: 'https://halcyon-theme.netlify.com/'
 tech:
-  - React.jsx
+  - React
   - Node.js
-  - G-Maps
+  - Google Maps
   - MongoDB
 ---
 
-A Camping site, Which lists all the sites on a particular area. This uses [G-Maps Free version](https://developers.google.com/maps/documentation/javascript/add-google-map#web-components), To show all the camps, their reviews, posts. It also has user Forum feedback for the camping sites.
+A camping site that lists campgrounds in an area. It uses the [Google Maps](https://developers.google.com/maps/documentation/javascript/add-google-map#web-components) free tier to show each camp with its reviews and posts, plus a user forum for feedback.

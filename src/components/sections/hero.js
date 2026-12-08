@@ -61,33 +61,21 @@ const Hero = () => {
 
   const one = <h1>Hi, my name is</h1>;
   const two = <h2 className="big-heading">Jeevanandham D.</h2>;
-  const three = <h3 className="big-heading">I build things for the web, mobile and more.</h3>;
+  const three = <h3 className="big-heading">I build fast, reliable systems that scale.</h3>;
   const four = (
-    <>
-      <p>
-        I’m a software engineer specializing in building (and occasionally designing) exceptional
-        digital experiences. Currently, I’m focused on building accessible, human-centered products
-        at &nbsp;
-        <a href="https://www.tekion.com/" target="_blank" rel="noreferrer">
-          Tekion
-        </a>
-        .
-        <p>
-          I've built many different kinds of websites and digital products with tools like React,
-          Next, Golang, Node.js, and more. At the end of the day, I'm not picky about the tech stack
-          I'm using, as long as I'm building something cool!
-        </p>
-      </p>
-    </>
+    <p>
+      I’m a full-stack software engineer in Chennai with 3+ years of experience across web, mobile
+      and backend. Currently, I’m an AI Software Development Engineer at{' '}
+      <a href="https://pando.ai/" target="_blank" rel="noreferrer">
+        Pando.ai
+      </a>
+      , building logistics SaaS: real-time carrier rates, shipment tracking and carrier
+      integrations.
+    </p>
   );
   const five = (
-    <a
-      className="email-link"
-      href="https://www.newline.co/courses/build-a-spotify-connected-app"
-      target="_blank"
-      rel="noreferrer"
-    >
-      Check out my course!
+    <a className="email-link" href="/resume.pdf" target="_blank" rel="noreferrer">
+      View my resume
     </a>
   );
 

@@ -1,13 +1,12 @@
 ---
-date: '2022-08-22'
+date: '2022-04-01'
 title: 'Associate Trainee'
 company: 'Shiash Info Solutions'
 location: 'Chennai, TN'
-range: 'July - Oct 2023'
+range: 'Apr - Oct 2022'
 url: 'https://www.shiashInfo.com/'
 ---
 
-- Engineered and improved major features of Tekion's customer-facing web app using Java, Html and JS
-- Proposed architectural framework changes
-- migration of db from Nosql to Sql
-- Collaborated with team members to ensure quality user experiences across Web applications
+- Developed full-stack applications using Java (Spring Boot), React.js and MySQL
+- Built RESTful APIs and integrated them with frontend components
+- Implemented user authentication and authorization using JWT and OAuth
